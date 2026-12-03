@@ -9,7 +9,7 @@
 [![Descargar](https://img.shields.io/github/v/release/Chinoz17/FR4ME?label=Descargar&style=for-the-badge&color=ff8a65)](https://github.com/Chinoz17/FR4ME/releases/latest)
 [![Discord](https://img.shields.io/badge/Discord-Kane%20Sqd-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/esfyytnsFb)
 
-<img src="docs/portada.png" width="900" alt="FR4ME: Interpolar, clips de Discord en Descargar y Voces, con temas «Tu imagen»">
+<img src="docs/portada.png" width="900" alt="FR4ME: Interpolar con el tema Cerezo, clips de Discord en Descargar con Bosque y Voces con Marea">
 
 </div>
 
@@ -45,10 +45,10 @@ Te dice con qué versión de **After Effects** se guardó un `.aep` y lo baja a 
 
 ## Hazla tuya
 
-**9 temas de colores** en modo claro u oscuro, el estilo **Cristal** (en Windows 11 deja ver lo que hay detrás de la ventana) y el tema **«Tu imagen»**: pon la imagen que quieras de fondo y **los colores de la app salen de tu imagen**. Eliges cuánto se ve y qué parte. Está en español e inglés.
+**5 temas con ilustración de fondo** (Cerezo, Marea, Otoño, Nubes y Bosque), **9 temas de colores**, todos en modo claro u oscuro, y el estilo **Cristal** (en Windows 11 deja ver lo que hay detrás de la ventana). Con **«Tu imagen»** pones la imagen que quieras de fondo y **los colores de la app salen de tu imagen**; eliges cuánto se ve y qué parte. Está en español e inglés.
 
 <div align="center">
-<img src="docs/temas.png" width="900" alt="Temas de FR4ME: «Tu imagen» con aurora, Lavanda Cristal, «Tu imagen» con flores de cerezo, Menta y «Tu imagen» neón">
+<img src="docs/temas.png" width="900" alt="Temas de FR4ME con ilustración: Cerezo, Marea Cristal, Otoño, Nubes Cristal y Bosque en modo oscuro">
 </div>
 
 ### En Discord
@@ -103,7 +103,7 @@ FR4ME usa estos proyectos (gracias a sus autores):
 - **Vocals:** split vocals and music (or 4 stems) with Demucs, plus song recognition.
 - **AE Version:** see which After Effects version saved a `.aep` and save a copy for an older version (experimental).
 
-Themes include «Your image»: any picture as the background, with the app colors taken from it. FR4ME can also show what you're doing as your Discord activity (⚙ Settings → Community).
+Themes include 5 illustrated backgrounds (Cherry, Tide, Autumn, Clouds and Forest), 9 color themes and «Your image»: any picture as the background, with the app colors taken from it. FR4ME can also show what you're doing as your Discord activity (⚙ Settings → Community).
 
 Download `FR4ME-<version>.exe` from the [latest release](https://github.com/Chinoz17/FR4ME/releases/latest). If SmartScreen shows a warning, choose **More info → Run anyway**. Interpolate and Vocals need an NVIDIA RTX card and a one-time ~3.5 GB GPU pack, downloaded from inside the app. The app is available in English (⚙ Settings → General).
 
